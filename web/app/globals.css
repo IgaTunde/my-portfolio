@@ -1,0 +1,40 @@
+
+/* Tailwind v4 */
+@import "tailwindcss/preflight";
+@import "tailwindcss"; /* ---------- Design Tokens ---------- */
+:root {
+  --bg: 9 10 15;
+  --panel: 14 16 24;
+  --text: 248 250 252;
+  --muted: 148 163 184;
+  --accent: 99 102 241;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  background: rgb(var(--bg));
+  color: rgb(var(--text));
+  font-family: var(--font-inter);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.hfont {
+  font-family: var(--font-grotesk);
+}
+::selection {
+  background: rgba(var(--accent), 0.35);
+} /* Optional: subtle scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.14) transparent;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
